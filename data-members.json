@@ -71,7 +71,8 @@
     {
         "photo_url": "./members/feiyuan.png",
         "name": "Feiyuan Zhang",
-        "position": "PhD student"
+        "position": "PhD student",
+        "link": "https://farrenzhang.github.io/"
     },
     {
         "photo_url": "./members/zihao.jpg",
