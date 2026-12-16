@@ -41,7 +41,8 @@
     {
         "photo_url": "./members/xinyu.jpg",
         "name": "Xinyu Yang",
-        "position": "PhD student"
+        "position": "PhD student",
+        "link": "https://xinyu-yang.github.io/"
     },
     {
         "photo_url": "./members/yuxuanli.jpeg",
