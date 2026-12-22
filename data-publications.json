@@ -22,8 +22,7 @@
     },
     {
         "title": "PolicyCache: Intra-flow Learning in Congestion Control",
-        "authors": "Han Tian, Han Wang, Wenbo Li, Xudong Liao, Decang Sun, Wenxue Li, Donghui Chen, Bin Huang, Senbo Fu,
-Junxue Zhang, Dian Shen, Kai Chen",
+        "authors": "Han Tian, Han Wang, Wenbo Li, Xudong Liao, Decang Sun, Wenxue Li, Donghui Chen, Bin Huang, Senbo Fu,\nJunxue Zhang, Dian Shen, Kai Chen",
         "venue": "USENIX NSDI 2026"
     },
     {
