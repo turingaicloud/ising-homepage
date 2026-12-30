@@ -1,6 +1,14 @@
 {
     "news":[
     {
+      "time": "Dec 2026 ",
+      "content": "EhterNode is accepted to ASPLOS'27"
+    },
+    {
+      "time": "Dec 2026 ",
+      "content": "SAGE is accepted to NSDI'27"
+    },
+    {
       "time": "July 2026 ",
       "content": "Pyxis and PipeTune accepted to NSDI'27"
     },
